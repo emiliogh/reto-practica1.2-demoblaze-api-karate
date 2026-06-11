@@ -1,0 +1,12 @@
+CONCLUSIONES
+
+1. Se implementó exitosamente una solución de automatización API utilizando Karate Framework para validar los servicios de registro y autenticación de la plataforma Demoblaze.
+
+2. Se ejecutaron satisfactoriamente los cuatro escenarios definidos para la prueba técnica, obteniendo una tasa de éxito del 100%.
+
+3. La automatización permitió validar tanto escenarios positivos como negativos, verificando el comportamiento esperado de la API ante diferentes condiciones.
+
+4. Se comprobó el registro exitoso de nuevos usuarios, la detección de usuarios existentes, la autenticación correcta y el manejo adecuado de credenciales inválidas.
+
+5. Karate Framework permitió definir los escenarios de prueba  mediante sintaxis Gherkin, generando reportes HTML con el detalle de las peticiones, proporcionando evidencia de la ejecución realizada.
+
